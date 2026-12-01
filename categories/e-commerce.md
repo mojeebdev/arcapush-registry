@@ -1,9 +1,10 @@
 # E-commerce
 
-12 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+13 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[Digitally - Sell Digital Products, Files & License Keys on Shopify](https://arcapush.com/startup/e-commerce/digitally-sell-digital-products-files-license-keys-on-shopify)** · Product · Sell digital products effortlessly on Shopify. Upload files, manage license keys, set download limits & expirations. Automatic delivery via email & checkout. · Free tier: not stated
 - **[EcomDune](https://arcapush.com/startup/e-commerce/ecomdune)** · Product · Know Your Amazon Profit. Grow Your Business. · Free tier: not stated
+- **[FeeSlate](https://arcapush.com/startup/e-commerce/feeslate)** · Product · Free, source-cited U.S. seller, payment, freelance, and car auction fee calculators. · Free tier available
 - **[HAGS Clothing](https://arcapush.com/startup/e-commerce/hags-clothing)** · Product · HAGS Clothing · Free tier: not stated
 - **[Kaniva](https://arcapush.com/startup/e-commerce/kaniva)** · Product · Your business is hard enough. Your software shouldn’t be. · Free tier: not stated
 - **[nqzai](https://arcapush.com/startup/e-commerce/nqzai)** · Product · Find your next customer in a sentence. · Free tier: not stated

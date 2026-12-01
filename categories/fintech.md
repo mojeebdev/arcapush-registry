@@ -1,11 +1,13 @@
 # FinTech
 
-17 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+22 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[Ascendant Financial](https://arcapush.com/startup/fintech/ascendant-financial)** · Product · Infinite Banking advisors for families and business owners · Free tier: not stated
 - **[BestSendRate](https://arcapush.com/startup/fintech/bestsendrate)** · Product · BestSendRate is an independent comparison website for international money transfers · Free tier: not stated
 - **[Cash Book](https://arcapush.com/startup/fintech/cash-book)** · Product · Say it, snap it, or let Apple Pay log it. · Free tier: not stated
 - **[Decipherlabs](https://arcapush.com/startup/fintech/decipherlabs)** · Product · On-chain payroll infrastructure for DAOs and crypto-native teams. · Free tier: not stated
+- **[DeedArc](https://arcapush.com/startup/fintech/deedarc)** · Product · Property bridging finance software for UK limited companies · Free tier available
+- **[Find a Calculator](https://arcapush.com/startup/fintech/find-a-calculator)** · Product · Free financial calculators that show the formula · Free tier available
 - **[Flan](https://arcapush.com/startup/fintech/flan)** · Product · Financial Planning, Made Delightful · Free tier: not stated
 - **[FlashChange](https://arcapush.com/startup/fintech/flashchange)** · Product · Trusted gift card exchange, crypto exchange and cross-border payment · Free tier: not stated
 - **[helpdol](https://arcapush.com/startup/fintech/helpdol)** · Product · Real-Time Financial Control · Free tier: not stated
@@ -14,10 +16,13 @@
 - **[Oz Finance Hub](https://arcapush.com/startup/fintech/oz-finance-hub)** · Product · Australia's take-home pay and tax calculators, done right. · Free tier: not stated
 - **[QFXtoQBO](https://arcapush.com/startup/fintech/qfxtoqbo)** · Product · Convert QFX and CSV bank files to QBO locally in your browser. · Free tier: not stated
 - **[Raseed](https://arcapush.com/startup/fintech/raseed)** · Product · Transform the Way You Grow · Free tier: not stated
+- **[Righto Books](https://arcapush.com/startup/fintech/righto-books)** · Product · Free accounting app for Mac for freelancers and small businesses. · Free tier available
 - **[SeasonalVantage](https://arcapush.com/startup/fintech/seasonalvantage)** · Product · Trade Stocks and ETFs with Seasonal Timing Insights · Free tier: not stated
 - **[TallyClip](https://arcapush.com/startup/fintech/tallyclip)** · Product · Convert bank statement PDFs into clean Excel, CSV, or QuickBooks Online imports · Free tier: not stated
 - **[the calcolo iva](https://arcapush.com/startup/fintech/the-calcolo-iva)** · Product · Calculate VAT, Taxes & Salary in One Click · Free tier: not stated
+- **[UK Take-Home Pay Calculator](https://arcapush.com/startup/fintech/uk-take-home-pay-calculator)** · Product · Know exactly what lands in your bank account. · Free tier: not stated
 - **[ValueScreener](https://arcapush.com/startup/fintech/valuescreener)** · Product · Screen stocks with 30\+ value investing disciplines, then hear the night your thesis breaks · Free tier: not stated
+- **[Waffo Pancake - Global Revenue, Simplified for Developers](https://arcapush.com/startup/fintech/waffo-pancake-global-revenue-simplified-for-developers)** · Product · Stop building billing from scratch. Integrate our SDK to handle Payments, Tax, and MoR compliance across 173 countries. Perfect for solo founders and startups. · Free tier: not stated
 - **[ZikCards](https://arcapush.com/startup/fintech/zikcards)** · Product · US-issued Visa and Mastercard virtual cards for ad spend, AI tools and subscriptions, funded with USDT or USDC. · Free tier: not stated
 
 Licensed CC BY 4.0. Please attribute Arcapush.
