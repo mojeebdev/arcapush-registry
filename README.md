@@ -6,34 +6,34 @@ Only approved, visible, non-archived listings are included, and only public fiel
 
 ## Categories
 
-591 listings in 26 categories.
+637 listings in 26 categories.
 
-- [AI / ML](categories/ai-ml.md) (144)
+- [AI / ML](categories/ai-ml.md) (156)
 - [AI x Crypto](categories/ai-x-crypto.md) (1)
 - [CleanTech / Climate](categories/cleantech-climate.md) (1)
-- [Creator Economy](categories/creator-economy.md) (13)
+- [Creator Economy](categories/creator-economy.md) (14)
 - [Customer Support](categories/customer-support.md) (2)
-- [Developer Tools](categories/developer-tools.md) (48)
+- [Developer Tools](categories/developer-tools.md) (50)
 - [E-commerce](categories/e-commerce.md) (13)
-- [EdTech](categories/edtech.md) (20)
+- [EdTech](categories/edtech.md) (24)
 - [FinTech](categories/fintech.md) (22)
-- [Gaming / GameFi](categories/gaming-gamefi.md) (7)
+- [Gaming / GameFi](categories/gaming-gamefi.md) (9)
 - [HealthTech](categories/healthtech.md) (13)
-- [HRTech](categories/hrtech.md) (8)
+- [HRTech](categories/hrtech.md) (9)
 - [Infrastructure](categories/infrastructure.md) (7)
 - [LegalTech](categories/legaltech.md) (3)
-- [Lifestyle](categories/lifestyle.md) (15)
+- [Lifestyle](categories/lifestyle.md) (17)
 - [LogisticsTech](categories/logisticstech.md) (2)
-- [Media & Content](categories/media-content.md) (25)
-- [No-Code / Low-Code](categories/no-code-low-code.md) (5)
+- [Media & Content](categories/media-content.md) (26)
+- [No-Code / Low-Code](categories/no-code-low-code.md) (6)
 - [Open Source](categories/open-source.md) (1)
-- [Other](categories/other.md) (19)
+- [Other](categories/other.md) (20)
 - [Personal Development](categories/personal-development.md) (1)
 - [Privacy & Security](categories/privacy-security.md) (7)
-- [Productivity](categories/productivity.md) (66)
-- [PropTech](categories/proptech.md) (7)
-- [SaaS](categories/saas.md) (140)
-- [Social](categories/social.md) (1)
+- [Productivity](categories/productivity.md) (78)
+- [PropTech](categories/proptech.md) (8)
+- [SaaS](categories/saas.md) (144)
+- [Social](categories/social.md) (3)
 
 ## Contributing
 

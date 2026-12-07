@@ -1,6 +1,6 @@
 # Other
 
-19 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+20 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[AirLST](https://arcapush.com/startup/other/airlst)** · Product · Invitations, registration, check-in and every guest in between, in one event platform. · Free tier: not stated
 - **[Autheo](https://arcapush.com/startup/other/autheo)** · Product · Autheo is a Layer-0 Operating System with an integrated Layer-1 blockchain · Free tier: not stated
@@ -16,6 +16,7 @@
 - **[MP4toMP3](https://arcapush.com/startup/other/mp4tomp3)** · Product · Fast online MP4 to MP3 converter for real-world workflows. · Free tier: not stated
 - **[My Tools Suite Pro](https://arcapush.com/startup/other/my-tools-suite-pro)** · Product · free tools, online tools, tool directory, free online tools, productivity tools · Free tier: not stated
 - **[PiSpace Crypto – Crypto Market Tracker](https://arcapush.com/startup/other/pispace-crypto-crypto-market-tracker)** · Product · Free crypto market dashboard with live prices and funding rates · Free tier available
+- **[Raiting.kz](https://arcapush.com/startup/other/raiting-kz)** · Product · Company and services directory for Kazakhstan · Free tier available
 - **[SEO Tool Pilot](https://arcapush.com/startup/other/seo-tool-pilot)** · Product · SEOToolPilot – Free SEO Tools for Website Optimization · Free tier: not stated
 - **[Skool Video Downloader](https://arcapush.com/startup/other/skool-video-downloader)** · Product · Downloaders · Free tier: not stated
 - **[tralis.lt](https://arcapush.com/startup/other/tralis-lt)** · Product · Towing services and 24/7 roadside assistance throughout Lithuania · Free tier: not stated

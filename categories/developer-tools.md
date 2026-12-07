@@ -1,6 +1,6 @@
 # Developer Tools
 
-48 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+50 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[act101](https://arcapush.com/startup/developer-tools/act101)** · Product · Build bigger, better, faster, for less. · Free tier: not stated
 - **[Agentopia](https://arcapush.com/startup/developer-tools/agentopia)** · Product · A cozy office that visualizes your AI agents at work · Free tier: not stated
@@ -20,12 +20,14 @@
 - **[dcs4](https://arcapush.com/startup/developer-tools/dcs4)** · Product · Find available 4-letter .com domains before they hit the open market · Free tier: not stated
 - **[DeepSeekDSH](https://arcapush.com/startup/developer-tools/deepseekdsh)** · Product · Free DeepSeek agent harness tutorials, plugins and MCP guides for developers · Free tier: not stated
 - **[DemoVexa](https://arcapush.com/startup/developer-tools/demovexa)** · Product · Turn Your Code into Stunning Product Demo Videos · Free tier: not stated
+- **[dochost](https://arcapush.com/startup/developer-tools/dochost)** · Product · Turn HTML or Markdown into a shareable link, no signup · Free tier available
 - **[Fluxtail](https://arcapush.com/startup/developer-tools/fluxtail)** · Product · Manage your logs from your AI tools. · Free tier: not stated
 - **[Free App Logo](https://arcapush.com/startup/developer-tools/free-app-logo)** · Product · Create a professional app logo and every brand asset you need, completely free. · Free tier: not stated
 - **[FWFW](https://arcapush.com/startup/developer-tools/fwfw)** · Product · Discover the world's websites \+ free SEO & domain tools · Free tier: not stated
 - **[Haptics Explorer](https://arcapush.com/startup/developer-tools/haptics-explorer)** · Product · Feel iOS haptic patterns on a real iPhone, copy the code · Free tier: not stated
 - **[HOL Guard](https://arcapush.com/startup/developer-tools/hol-guard)** · Product · Policy checks for AI coding agent actions, run on your own machine · Free tier: not stated
 - **[jsonl.co](https://arcapush.com/startup/developer-tools/jsonl-co)** · Product · Free JSONL viewer and editor in your browser, built for large files · Free tier: not stated
+- **[LaunchSaaS](https://arcapush.com/startup/developer-tools/launchsaas)** · Product · The SaaS boilerplate built for AI coding agents · Free tier: not stated
 - **[Listings API](https://arcapush.com/startup/developer-tools/listings-api)** · Product · The local marketing API · Free tier: not stated
 - **[LogBrew](https://arcapush.com/startup/developer-tools/logbrew)** · Product · Find and fix production bugs with AI · Free tier: 100k errors and 50 GB of logs a month, no card needed
 - **[LurkAPI](https://arcapush.com/startup/developer-tools/lurkapi)** · Product · A social media data API that answers in about a second · Free tier: not stated
@@ -39,7 +41,7 @@
 - **[Scrapewise](https://arcapush.com/startup/developer-tools/scrapewise)** · Product · Turn ALL your competitors' pages into clean data. · Free tier: not stated
 - **[Shadcn Examples](https://arcapush.com/startup/developer-tools/shadcn-examples)** · Product · Reusable Shadcn UI Examples & Blocks · Free tier: not stated
 - **[SocQ](https://arcapush.com/startup/developer-tools/socq)** · Product · Social Data API · Free tier: not stated
-- **[Software Development Company - Enterprise Web &amp; Mobile Application Development](https://arcapush.com/startup/developer-tools/software-development-company-enterprise-web-amp-mobile-application-development)** · Product · Zealous System is an emerging software development company serving clients in Europe, UK and USA. We provide advanced web design, development and… · Free tier: not stated
+- **[Software Development Company - Enterprise Web & Mobile Application Development](https://arcapush.com/startup/developer-tools/software-development-company-enterprise-web-amp-mobile-application-development)** · Product · Zealous System is an emerging software development company serving clients in Europe, UK and USA. We provide advanced web design, development and… · Free tier: not stated
 - **[Sonar](https://arcapush.com/startup/developer-tools/sonar)** · Product · See what's really tracking on your site. · Free tier: not stated
 - **[Stackbrief](https://arcapush.com/startup/developer-tools/stackbrief)** · Product · The architectural brief before a code change. · Free tier: not stated
 - **[SubmitMyStartup](https://arcapush.com/startup/developer-tools/submitmystartup)** · Product · Find where to submit your startup: MCP server \+ planner · Free tier: Everything: the list, planner, API and MCP server, no sign-in
