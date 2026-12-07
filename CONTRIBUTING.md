@@ -19,7 +19,7 @@ Opening a pull request does not list a build, skip review or move it up the queu
 - at least 1 screenshot,
 - a description of 80 words or more.
 
-The full rules are at [arcapush.com/docs#quality-bar](https://arcapush.com/docs#quality-bar).
+The full rules are at [docs.arcapush.com/#quality-bar](https://docs.arcapush.com/#quality-bar).
 
 ## Do not include
 

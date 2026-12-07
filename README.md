@@ -1,6 +1,6 @@
 # Arcapush registry
 
-An open, plain-markdown list of the products, AI agents and hackathon builds approved on [Arcapush](https://arcapush.com), one file per category. Each entry has the build's name, its tagline, its free-tier line as the builder stated it, and a link to its Arcapush page.
+[Arcapush](https://arcapush.com) is the public registry for what independent builders ship. This is an open, plain-markdown copy of it: the products, AI agents and hackathon builds published there, one file per category. Each entry has the build's name, its tagline, its free-tier line as the builder stated it, and a link to its Arcapush page.
 
 Only approved, visible, non-archived listings are included, and only public fields. No emails or other private details are ever published here.
 
@@ -42,7 +42,7 @@ It becomes a draft submission on Arcapush and is reviewed like every other submi
 
 ## Quality bar
 
-The same bar Arcapush publishes at [arcapush.com/docs#quality-bar](https://arcapush.com/docs#quality-bar). A build is listed when it has:
+The same bar Arcapush publishes at [docs.arcapush.com/#quality-bar](https://docs.arcapush.com/#quality-bar). A build is listed when it has:
 
 - a live primary URL,
 - a real logo (not a placeholder),
