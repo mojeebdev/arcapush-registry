@@ -8,6 +8,8 @@ Only approved, visible, non-archived listings are included, and only public fiel
 
 637 listings in 26 categories.
 
+> **Last generated:** 7 December 2026 (UTC)
+
 - [AI / ML](categories/ai-ml.md) (156)
 - [AI x Crypto](categories/ai-x-crypto.md) (1)
 - [CleanTech / Climate](categories/cleantech-climate.md) (1)
