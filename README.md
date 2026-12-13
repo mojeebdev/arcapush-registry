@@ -1,6 +1,6 @@
 # Arcapush registry
 
-[Arcapush](https://arcapush.com) is the public registry for what independent builders ship. This is an open, plain-markdown copy of it: the products, AI agents and hackathon builds published there, one file per category. Each entry has the build's name, its tagline, its free-tier line as the builder stated it, and a link to its Arcapush page.
+[Arcapush](https://arcapush.com) is discovery and distribution infrastructure for independent builders. This is an open, plain-markdown copy of its public listings: the products, AI agents and hackathon builds published there, one file per category. Each entry has the build's name, its tagline, its free-tier line as the builder stated it, and a link to its Arcapush page.
 
 Only approved, visible, non-archived listings are included, and only public fields. No emails or other private details are ever published here.
 
