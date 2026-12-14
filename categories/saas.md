@@ -1,15 +1,18 @@
 # SaaS
 
-144 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+154 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[9bot](https://arcapush.com/startup/saas/9bot)** · Product · WhatsApp group bot for moderation, automation & APIs · Free tier: not stated
 - **[Accesstive](https://arcapush.com/startup/saas/accesstive)** · Product · Accesstive: Accessibility Compliance. Done Right. · Free tier: not stated
 - **[Adobe Firefly Background Remover](https://arcapush.com/startup/saas/adobe-firefly-background-remover)** · Product · Adobe Firefly AI Background Remover: free one-click transparent cutouts · Free tier: not stated
-- **[ADON FotoBusiness](https://arcapush.com/startup/saas/adon-fotobusiness)** · Product · CRM, online booking and client galleries for photographers and photo studios · Free tier: not stated
+- **[ADON FotoBusiness](https://arcapush.com/startup/saas/adon-fotobusiness)** · Product · Online galleries and CRM for photographers: deliver and sell photos, manage clients and bookings · Free tier: not stated
+- **[AeoNut](https://arcapush.com/startup/saas/aeonut)** · Product · AI visibility tracking infrastructure, free for one brand. Runs on your keys, so data is at cost. Every engine and unlimited prompts. · Free tier available
+- **[Africala](https://arcapush.com/startup/saas/africala)** · Product · Enterprise SMS, Voice & WhatsApp API Platform Across Africa · Free tier: not stated
 - **[AmbiChat](https://arcapush.com/startup/saas/ambichat)** · Product · AmbiChat – Free Live Chat Software for Websites · Free tier: not stated
 - **[anewera](https://arcapush.com/startup/saas/anewera)** · Product · Agent-ready company profiles for the AI era · Free tier: not stated
 - **[Apex Suite AI](https://arcapush.com/startup/saas/apex-suite-ai)** · Product · One Suite. Infinite Scale. · Free tier: not stated
 - **[AppealMyTax](https://arcapush.com/startup/saas/appealmytax)** · Product · Check your property taxes in 2 minutes. Appeal in 5 · Free tier: not stated
+- **[AppScreenshots](https://arcapush.com/startup/saas/appscreenshots)** · Product · App store screenshot generator for iOS, Android & more · Free tier available
 - **[Arceus Legal](https://arcapush.com/startup/saas/arceus-legal)** · Product · Arceus is the modern law firm for the fastest-growing companies · Free tier: not stated
 - **[aSERP](https://arcapush.com/startup/saas/aserp)** · Product · Brand visibility, competitive intelligence and MCP-powered insights for AI search. · Free tier: not stated
 - **[AudioWallet](https://arcapush.com/startup/saas/audiowallet)** · Product · Order Personalized Voice Notes. Get Paid for Your Own Voice. · Free tier: not stated
@@ -23,6 +26,7 @@
 - **[bulk sms saudi](https://arcapush.com/startup/saas/bulk-sms-saudi)** · Product · Direct Carrier-Connected Bulk SMS Gateway in Saudi Arabia · Free tier: not stated
 - **[CertAssist](https://arcapush.com/startup/saas/certassist)** · Product · CertAssist – Simple Compliance Certification & Audit Readiness Platform · Free tier: not stated
 - **[Chatlis CRM](https://arcapush.com/startup/saas/chatlis-crm)** · Product · Future of customer relationships is now · Free tier: not stated
+- **[Cloziq](https://arcapush.com/startup/saas/cloziq)** · Product · AI sales agent for Instagram, Messenger and WhatsApp · Free tier available
 - **[Co-GM](https://arcapush.com/startup/saas/co-gm)** · Product · The Co-GM your guild never had · Free tier: not stated
 - **[ContextBolt SEO](https://arcapush.com/startup/saas/contextbolt-seo)** · Product · Find your next SEO move inside Claude and Codex · Free tier: not stated
 - **[CubexSoft OLM Converter](https://arcapush.com/startup/saas/cubexsoft-olm-converter)** · Product · Convert OLM Files into 20\+ Flexible Output Options · Free tier: not stated
@@ -40,8 +44,10 @@
 - **[Free Chinese Zodiac, BaZi & Feng Shui Tools \| ChineseFortuneTools](https://arcapush.com/startup/saas/free-chinese-zodiac-bazi-amp-feng-shui-tools-chinesefortunetools)** · Product · Explore free Chinese Zodiac, BaZi, Feng Shui and Chinese calendar tools. Find your zodiac sign, build a Four Pillars chart and explore traditional Chinese cultu · Free tier available
 - **[GalleryDock](https://arcapush.com/startup/saas/gallerydock)** · Product · Online client galleries for photographers and filmmakers · Free tier available
 - **[Gamified SaaS Directory & Launch Map \| SaaSCity](https://arcapush.com/startup/saas/gamified-saas-directory-amp-launch-map-saascity)** · Product · The gamified SaaS directory where builders launch on a live city map. · Free tier: not stated
+- **[GEOboom](https://arcapush.com/startup/saas/geoboom)** · Product · Link building and mention outreach to the sites AI search engines cite in your niche · Free tier: not stated
 - **[Getlead](https://arcapush.com/startup/saas/getlead)** · Product · Find, verify and cold-email B2B leads in one tool, for one lifetime payment. · Free tier: not stated
 - **[Glo Invoice](https://arcapush.com/startup/saas/glo-invoice)** · Product · Glo Invoice – Invoicing, Estimates & Payments · Free tier: not stated
+- **[GMBBriefcase: Complete Local SEO & GBP Management Platform](https://arcapush.com/startup/saas/gmbbriefcase-complete-local-seo-gbp-management-platform)** · Product · Dominate local search with GMBBriefcase. Optimize your Google Business Profile, automate reputation management, and unify customer messaging in one place. · Free tier: not stated
 - **[Going Rate](https://arcapush.com/startup/saas/going-rate)** · Product · Free branded cost calculators that turn website visitors into qualified leads. · Free tier: not stated
 - **[Google Maps Scraper](https://arcapush.com/startup/saas/google-maps-scraper)** · Product · Chrome extension that exports Google Maps business listings to CSV or XLSX · Free tier: not stated
 - **[GPT CLEANUP AI](https://arcapush.com/startup/saas/gpt-cleanup-ai)** · Product · FREE CHATGPT AI TEXT CLEANER · Free tier: not stated
@@ -61,6 +67,7 @@
 - **[Junocal](https://arcapush.com/startup/saas/junocal)** · Product · Run bookings, payments and memberships in one place · Free tier: not stated
 - **[Karma.Domains](https://arcapush.com/startup/saas/karma-domains)** · Product · Expired domains with Wayback spam checks, API and MCP · Free tier available
 - **[Kerbrank](https://arcapush.com/startup/saas/kerbrank)** · Product · See where Google puts you. Street by street. · Free tier: not stated
+- **[Krawlup](https://arcapush.com/startup/saas/krawlup)** · Product · See which brands AI assistants recommend in your niche, with a free AI visibility report · Free tier available
 - **[Label Cleanup](https://arcapush.com/startup/saas/label-cleanup)** · Product · AI metadata cleanup for photos & videos. · Free tier: not stated
 - **[Leadeon](https://arcapush.com/startup/saas/leadeon)** · Product · AI growth tool for X and LinkedIn: write in your voice, schedule, find leads · Free tier: not stated
 - **[Ledgo CRM](https://arcapush.com/startup/saas/ledgo-crm)** · Product · crm for sales · Free tier: not stated
@@ -96,6 +103,7 @@
 - **[Repairius](https://arcapush.com/startup/saas/repairius)** · Product · Repairius – All-in-One Repair Shop & Service Management Software · Free tier: not stated
 - **[Revamp](https://arcapush.com/startup/saas/revamp)** · Product · Website redesign with AI in minutes — All-in-one platform · Free tier: not stated
 - **[reviewfinder](https://arcapush.com/startup/saas/reviewfinder)** · Product · every review of a company · Free tier: not stated
+- **[Rezervomat](https://arcapush.com/startup/saas/rezervomat)** · Product · Online booking system for businesses and service providers · Free tier: Free plan for small businesses, no card needed
 - **[RicordamiApp](https://arcapush.com/startup/saas/ricordamiapp)** · Product · Send WhatsApp appointment reminders automatically and keep your calendar full. · Free tier: not stated
 - **[robodocxs.ai](https://arcapush.com/startup/saas/robodocxs-ai)** · Product · AI agents that work inside your systems, with your team always in control. · Free tier: not stated
 - **[RomeoSEO](https://arcapush.com/startup/saas/romeoseo)** · Product · Get in, loser. We're doing SEO. · Free tier: not stated
@@ -128,6 +136,7 @@
 - **[The Database of Startups Built by Indie Founders \| IndieTool](https://arcapush.com/startup/saas/the-database-of-startups-built-by-indie-founders-indietool)** · Product · The ultimate directory for indie hackers and indie founders. Discover innovative startups, build high-quality backlinks, and get traffic for your app. · Free tier: not stated
 - **[The Privacy-first Google Analytics Alternative](https://arcapush.com/startup/saas/the-privacy-first-google-analytics-alternative)** · Product · Analytise is a privacy-first Google Analytics alternative that tracks traffic, LLM referrals, conversions, and revenue in real time. · Free tier: not stated
 - **[The Salon Ads Studio](https://arcapush.com/startup/saas/the-salon-ads-studio)** · Product · Full weeks, not full Saturdays · Free tier: not stated
+- **[The Sport Stack](https://arcapush.com/startup/saas/the-sport-stack)** · Product · Sports betting projections, power ratings and line movement, with every staked play graded on a public track record · Free tier available
 - **[TrackMedia](https://arcapush.com/startup/saas/trackmedia)** · Product · The Agentic Social Media Content Engine to Scale Your Revenue · Free tier: not stated
 - **[TriRank](https://arcapush.com/startup/saas/trirank)** · Product · AI visibility for your site — see whether ChatGPT, Perplexity, Claude, Gemini, and Google AI cite you · Free tier: not stated
 - **[TrueSend \| Email Marketing Platform](https://arcapush.com/startup/saas/truesend-email-marketing-platform)** · Product · Email Marketing Software with Better Deliverability · Free tier: not stated
@@ -142,6 +151,7 @@
 - **[Warmloop](https://arcapush.com/startup/saas/warmloop)** · Product · Meeting-first LinkedIn outreach, run by an AI SDR · Free tier: not stated
 - **[Webinarcafe](https://arcapush.com/startup/saas/webinarcafe)** · Product · Over 10,000 directories in db and growing in ListingBott\! List SaaS, product, or website on 100\+ directories in one click, saving you days of work to focus on m · Free tier: not stated
 - **[Well Driller Finder](https://arcapush.com/startup/saas/well-driller-finder)** · Product · Drilling a well is a five‑figure decision. · Free tier: not stated
+- **[Whats360](https://arcapush.com/startup/saas/whats360)** · Product · WhatsApp order alerts and notifications for online stores · Free tier: not stated
 - **[Whisperchat AI](https://arcapush.com/startup/saas/whisperchat-ai)** · Product · visitors to lead · Free tier: not stated
 - **[Workshop Hub](https://arcapush.com/startup/saas/workshop-hub)** · Product · Workshop management software for Australian mechanics · Free tier: not stated
 - **[zaDojo](https://arcapush.com/startup/saas/zadojo)** · Product · Free MCP for Google Search Console, Google Analytics and live SERP data. Keyword research, rank tracking, site audits and AI prompt tracking for SEO, GEO and AEO, in Claude, ChatGPT and Cursor. · Free tier available
