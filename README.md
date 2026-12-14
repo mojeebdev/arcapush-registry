@@ -6,36 +6,40 @@ Only approved, visible, non-archived listings are included, and only public fiel
 
 ## Categories
 
-637 listings in 26 categories.
+734 listings in 30 categories.
 
-> **Last generated:** 7 December 2026 (UTC)
+> **Last generated:** 2026-12-14 (UTC)
 
-- [AI / ML](categories/ai-ml.md) (156)
-- [AI x Crypto](categories/ai-x-crypto.md) (1)
+- [AI / ML](categories/ai-ml.md) (177)
+- [AI x Crypto](categories/ai-x-crypto.md) (2)
 - [CleanTech / Climate](categories/cleantech-climate.md) (1)
-- [Creator Economy](categories/creator-economy.md) (14)
+- [Creator Economy](categories/creator-economy.md) (15)
 - [Customer Support](categories/customer-support.md) (2)
-- [Developer Tools](categories/developer-tools.md) (50)
-- [E-commerce](categories/e-commerce.md) (13)
-- [EdTech](categories/edtech.md) (24)
-- [FinTech](categories/fintech.md) (22)
-- [Gaming / GameFi](categories/gaming-gamefi.md) (9)
-- [HealthTech](categories/healthtech.md) (13)
+- [Developer Tools](categories/developer-tools.md) (61)
+- [E-commerce](categories/e-commerce.md) (17)
+- [EdTech](categories/edtech.md) (26)
+- [Finance](categories/finance.md) (1)
+- [FinTech](categories/fintech.md) (25)
+- [Gaming / GameFi](categories/gaming-gamefi.md) (11)
+- [HealthTech](categories/healthtech.md) (14)
 - [HRTech](categories/hrtech.md) (9)
 - [Infrastructure](categories/infrastructure.md) (7)
 - [LegalTech](categories/legaltech.md) (3)
-- [Lifestyle](categories/lifestyle.md) (17)
+- [Lifestyle](categories/lifestyle.md) (23)
 - [LogisticsTech](categories/logisticstech.md) (2)
-- [Media & Content](categories/media-content.md) (26)
+- [Media & Content](categories/media-content.md) (39)
 - [No-Code / Low-Code](categories/no-code-low-code.md) (6)
 - [Open Source](categories/open-source.md) (1)
-- [Other](categories/other.md) (20)
+- [Other](categories/other.md) (22)
+- [Payments](categories/payments.md) (1)
 - [Personal Development](categories/personal-development.md) (1)
-- [Privacy & Security](categories/privacy-security.md) (7)
-- [Productivity](categories/productivity.md) (78)
+- [Privacy & Security](categories/privacy-security.md) (13)
+- [Productivity](categories/productivity.md) (85)
 - [PropTech](categories/proptech.md) (8)
-- [SaaS](categories/saas.md) (144)
-- [Social](categories/social.md) (3)
+- [SaaS](categories/saas.md) (154)
+- [Social](categories/social.md) (6)
+- [Wallet & Identity](categories/wallet-identity.md) (1)
+- [Web3 / Crypto](categories/web3-crypto.md) (1)
 
 ## Contributing
 

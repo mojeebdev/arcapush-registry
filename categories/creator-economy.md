@@ -1,11 +1,12 @@
 # Creator Economy
 
-14 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+15 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[Attentionclaw](https://arcapush.com/startup/creator-economy/attentionclaw)** · Product · Create scroll-stopping slideshows in minutes · Free tier: not stated
 - **[CleanBleep](https://arcapush.com/startup/creator-economy/cleanbleep)** · Product · Auto-bleep swear words in your video and audio · Free tier available
 - **[ContentCreators.com](https://arcapush.com/startup/creator-economy/contentcreators-com)** · Product · Create, Grow, Monetize. The only bookmark a content creator needs. · Free tier: not stated
 - **[Drry](https://arcapush.com/startup/creator-economy/drry)** · Product · Turn your audience into recurring revenue · Free tier: not stated
+- **[Eraser Magic Eraser](https://arcapush.com/startup/creator-economy/eraser-magic-eraser)** · Product · Remove objects, people, text, logos and watermarks from photos with AI. · Free tier: not stated
 - **[Letras Diferentes](https://arcapush.com/startup/creator-economy/letras-diferentes)** · Product · A free fancy-text generator that turns text into different, cursive and beautiful letter styles to copy and paste. · Free tier available
 - **[NarrateAI — Voice Over Studio](https://arcapush.com/startup/creator-economy/narrateai-voice-over-studio)** · Product · A modern voiceover studio with narrative story suggestions and multiple voice choices. · Free tier: not stated
 - **[PicCollages](https://arcapush.com/startup/creator-economy/piccollages)** · Product · Create free photo collages and stitched images with local browser processing. · Free tier: not stated

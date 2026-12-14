@@ -1,8 +1,9 @@
 # Other
 
-20 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+22 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[AirLST](https://arcapush.com/startup/other/airlst)** · Product · Invitations, registration, check-in and every guest in between, in one event platform. · Free tier: not stated
+- **[AstroSeek](https://arcapush.com/startup/other/astroseek)** · Product · Astrocartography chart calculator that maps planetary lines worldwide. Toggle Sun to Jupiter lines and click any place to see which lines pass near a city. · Free tier available
 - **[Autheo](https://arcapush.com/startup/other/autheo)** · Product · Autheo is a Layer-0 Operating System with an integrated Layer-1 blockchain · Free tier: not stated
 - **[Bay Compress](https://arcapush.com/startup/other/bay-compress)** · Product · Fast online video compressor for real-world workflows. · Free tier: not stated
 - **[bus rental dubai](https://arcapush.com/startup/other/bus-rental-dubai)** · Product · bus rental dubai · Free tier available
@@ -10,6 +11,7 @@
 - **[Efficienco](https://arcapush.com/startup/other/efficienco)** · Product · Free calculators for construction, home improvement and building trades. · Free tier: not stated
 - **[FindMyReviews](https://arcapush.com/startup/other/findmyreviews)** · Product · Real reviews that grow local businesses · Free tier: not stated
 - **[Fixxypros](https://arcapush.com/startup/other/fixxypros)** · Product · Fixxy – AI-Powered Home Services Marketplace & Contractor Management Software · Free tier: not stated
+- **[Image to Stencil Converter](https://arcapush.com/startup/other/image-to-stencil-converter)** · Product · Turn any photo, logo or drawing into a cut-ready stencil you can print or cut. · Free tier available
 - **[Lab Laps](https://arcapush.com/startup/other/lab-laps)** · Product · Every Lab Tool, in one App. · Free tier: not stated
 - **[Liners Africa](https://arcapush.com/startup/other/liners-africa)** · Product · Discover. Compare. Review · Free tier: not stated
 - **[Mac App Index](https://arcapush.com/startup/other/mac-app-index)** · Product · The best apps for your Mac · Free tier: not stated

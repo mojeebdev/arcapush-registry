@@ -1,14 +1,17 @@
 # AI / ML
 
-156 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+177 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[4agent — Discover Tools Built for AI Agents](https://arcapush.com/startup/ai-ml/4agent-discover-tools-built-for-ai-agents)** · Product · The tool discovery platform for AI agents. Browse, search, and integrate agent-friendly services via API and MCP. · Free tier: not stated
+- **[AfterLead](https://arcapush.com/startup/ai-ml/afterlead)** · Product · Custom AI agents for a sales team. · Free tier: not stated
 - **[Agenlify](https://arcapush.com/startup/ai-ml/agenlify)** · Product · Find an AI agent for your task · Free tier: not stated
 - **[Agent Insight](https://arcapush.com/startup/ai-ml/agent-insight)** · Product · Agent evaluation on the standards you define. · Free tier: not stated
+- **[AgentHiveX](https://arcapush.com/startup/ai-ml/agenthivex)** · Product · Discover the best AI agents and tools · Free tier available
 - **[AI Bikini Try-On](https://arcapush.com/startup/ai-ml/ai-bikini-try-on)** · Product · AI Bikini Generator · Free tier: not stated
 - **[AI GIF Studio](https://arcapush.com/startup/ai-ml/ai-gif-studio)** · Product · Make animated GIFs in your browser for free, or generate AI scenes with credits · Free tier available
 - **[AI Halloween Photo Generator](https://arcapush.com/startup/ai-ml/ai-halloween-photo-generator)** · Product · AI Halloween creates seasonal costume portraits from your reference photo. Pick a look, upload JPG/PNG/WebP, and generate without writing prompts. · Free tier: not stated
 - **[AI Holiday Portraits](https://arcapush.com/startup/ai-ml/ai-holiday-portraits)** · Product · AI holiday portraits from separate phone photos: put every relative and pet into one Christmas scene, plus a 5x7 printable card. · Free tier available
+- **[AI Image Editor](https://arcapush.com/startup/ai-ml/ai-image-editor)** · Product · Edit any photo with simple text prompts - free AI photo editor online, no sign-up. · Free tier available
 - **[AI Jingle Maker - Create Radio Jingles, Intros, and Station IDs](https://arcapush.com/startup/ai-ml/ai-jingle-maker-create-radio-jingles-intros-and-station-ids)** · Product · Create radio jingles, station IDs, intros, and sponsor tags from text with AI voice and music. · Free tier: not stated
 - **[AI Manga Translator](https://arcapush.com/startup/ai-ml/ai-manga-translator)** · Product · Translate full manga pages with text in the bubbles · Free tier: not stated
 - **[AI Plaza](https://agents.arcapush.com/ai-plaza)** · AI agent · AI Plaza – Find AI Tools for Your Tasks · Free tier: not stated
@@ -23,11 +26,13 @@
 - **[AnswerLine](https://arcapush.com/startup/ai-ml/answerline)** · Product · See what AI tells your customers · Free tier: not stated
 - **[AnyScript](https://arcapush.com/startup/ai-ml/anyscript)** · Product · Timestamped TikTok, Instagram and YouTube transcripts for video research · Free tier available
 - **[APPLORE](https://arcapush.com/startup/ai-ml/applore)** · Product · Make your app icon, animate it, ship store screenshots · Free tier: not stated
+- **[Arui.AI](https://arcapush.com/startup/ai-ml/arui-ai)** · Product · Free all-in-one AI studio that turns prompts into videos, images, voiceovers, music and 3D inside one browser canvas. · Free tier available
 - **[AudioIntoText](https://arcapush.com/startup/ai-ml/audiointotext)** · Product · Free online audio to text converter \(up to 30 min free\) · Free tier: Free up to 30 min per file
 - **[Aventail](https://arcapush.com/startup/ai-ml/locai)** · Product · Deploy AI and control where requests are processed · Free tier: not stated
 - **[AZN8](https://arcapush.com/startup/ai-ml/azn8)** · Product · The directory built for AI agents and makers · Free tier: not stated
 - **[Ba-Zi.ai](https://arcapush.com/startup/ai-ml/ba-zi-ai)** · Product · Free AI BaZi charting and plain-language readings. · Free tier: not stated
 - **[Beautyface](https://arcapush.com/startup/ai-ml/beautyface)** · Product · Turn selfies into professional AI headshots and portraits · Free tier: Free AI headshots and portraits from selfies
+- **[bgmatte](https://arcapush.com/startup/ai-ml/bgmatte)** · Product · Free AI background remover for images, video & GIF — no signup · Free tier available
 - **[Bizmuse AI](https://arcapush.com/startup/ai-ml/bizmuse-ai)** · Product · Turn songs, lyrics, and ideas into directed AI music videos. · Free tier: not stated
 - **[BlackInk AI](https://arcapush.com/startup/ai-ml/blackink-ai)** · Product · Create unique tattoos in seconds. · Free tier: not stated
 - **[BlueHumanizer](https://arcapush.com/startup/ai-ml/bluehumanizer)** · Product · Make Your Text Human · Free tier: not stated
@@ -51,14 +56,18 @@
 - **[ConsistentCharacterAI](https://arcapush.com/startup/ai-ml/consistentcharacterai)** · Product · Create the same character in any pose and scene · Free tier: not stated
 - **[Coralflavor](https://arcapush.com/startup/ai-ml/coralflavor)** · Product · Freedom-First Unfiltered AI · Free tier: not stated
 - **[CustomTattoo AI](https://arcapush.com/startup/ai-ml/customtattoo-ai)** · Product · Generate custom tattoo designs and preview them on your skin. · Free tier: not stated
+- **[DELFI](https://arcapush.com/startup/ai-ml/delfi)** · Product · DELFI — AI photos and videos for fashion brands · Free tier: not stated
+- **[DrawCAD](https://arcapush.com/startup/ai-ml/drawcad)** · Product · AI CAD drawing generator: text or sketch to technical drawings · Free tier available
 - **[Dreamixel](https://arcapush.com/startup/ai-ml/dreamixel)** · Product · Free AI image generator in the browser, no sign-up or credits needed · Free tier available
 - **[Filmexo](https://arcapush.com/startup/ai-ml/filmexo)** · Product · One browser workflow for multi-model 1080p AI video & sound. · Free tier: Explore video examples and sign up without a card.
 - **[Flaq AI](https://arcapush.com/startup/ai-ml/flaq-ai)** · Product · Unified API for leading AI image, video, and text models. · Free tier: not stated
 - **[Flux Kontext AI](https://arcapush.com/startup/ai-ml/flux-kontext-ai)** · Product · Advanced AI image generation platform powered by Flux Kontext. Create stunning images from text, edit existing images, and process multiple images with cutting- · Free tier: not stated
 - **[Flying Car AI](https://arcapush.com/startup/ai-ml/flying-car-ai)** · Product · Turn one photo of your car into a cinematic stunt video. · Free tier: not stated
 - **[Fomrix](https://arcapush.com/startup/ai-ml/fomrix)** · Product · Turn images and text into 3D GLB assets, with free browser 3D utilities. · Free tier: not stated
+- **[FreeAIGenerator.ai](https://arcapush.com/startup/ai-ml/freeaigenerator-ai)** · Product · Free AI image generator in the browser with no sign-up, plus local MP4 trimming · Free tier: not stated
 - **[FreePSLScore](https://arcapush.com/startup/ai-ml/freepslscore)** · Product · Free PSL score test and AI face analysis · Free tier: Free browser-based basic PSL score, no signup required
 - **[FunClip](https://arcapush.com/startup/ai-ml/funclip)** · Product · Make AI videos from your photos with a one-time purchase · Free tier: not stated
+- **[GatsbyAI](https://arcapush.com/startup/ai-ml/gatsbyai)** · Product · Free AI video and image generator with multiple models in one workspace. · Free tier: not stated
 - **[GenderSwapApp](https://arcapush.com/startup/ai-ml/genderswapapp)** · Product · Browser-based AI gender swap filter that turns one selfie into a portrait of the same person as the opposite gender. · Free tier available
 - **[Genjutsu AI](https://arcapush.com/startup/ai-ml/genjutsu-ai)** · Product · Recast any video with your own people, pets or products · Free tier: not stated
 - **[GhibliIA](https://arcapush.com/startup/ai-ml/ghibliia)** · Product · GhibliIA pairs its Ghibli art generator with an AI image generator, an AI video generator, an AI music generator, Effects, Templates and Agent Mode. · Free tier: not stated
@@ -70,8 +79,10 @@
 - **[Humanize Ink](https://arcapush.com/startup/ai-ml/humanize-ink)** · Product · Free AI humanizer: rewrite English drafts in Natural, Professional or Casual tone. · Free tier: not stated
 - **[Image to Layers AI](https://arcapush.com/startup/ai-ml/image-to-layers-ai)** · Product · Split images into editable transparent PNG layers · Free tier: not stated
 - **[Image to Prompt](https://arcapush.com/startup/ai-ml/image-to-prompt)** · Product · Turn reference images into editable AI prompts · Free tier: not stated
+- **[Image3D](https://arcapush.com/startup/ai-ml/image3d)** · Product · Image to 3D model generator: turn any photo to 3D model online in seconds. Inspect live PBR, Clay, and Wireframe previews, then export private GLB, STL, OBJ… · Free tier: not stated
 - **[Imgkits](https://arcapush.com/startup/ai-ml/imgkits)** · Product · All-in-one AI image and video editor · Free tier: not stated
 - **[imgs-ai](https://arcapush.com/startup/ai-ml/imgs-ai)** · Product · AI images and videos across web, CLI and Agent Skills · Free tier: not stated
+- **[ImgToImg AI](https://arcapush.com/startup/ai-ml/imgtoimg-ai)** · Product · Free AI image-to-image editor that restyles any photo in seconds · Free tier available
 - **[Inbox Spam Filter](https://arcapush.com/startup/ai-ml/inbox-spam-filter)** · Product · AI spam scoring for HubSpot Shared Inbox · Free tier: not stated
 - **[Kerox: Pay-as-you-go AI Image & Video Generator and API](https://arcapush.com/startup/ai-ml/kerox-pay-as-you-go-ai-image-video-generator-and-api)** · Product · Generate AI images and videos with Seedance, Seedream, Wan and more, in your browser or through one API. Pay per successful generation, no subscription. · Free tier: not stated
 - **[KidTeller](https://arcapush.com/startup/ai-ml/kidteller)** · Product · Personalized storybooks, written and illustrated in minutes. · Free tier: not stated
@@ -79,9 +90,11 @@
 - **[Kling 4.0](https://arcapush.com/startup/ai-ml/kling-4-0)** · Product · Turn ideas and images into cinematic clips with Kling 4.0 AI . Make videos up to 30s with synced sound, guided by references or keyframes. Start creating for… · Free tier: not stated
 - **[LinkJob AI](https://arcapush.com/startup/ai-ml/linkjob-ai)** · Product · AI job search copilot · Free tier: not stated
 - **[LiveFaceSwap AI](https://arcapush.com/startup/ai-ml/livefaceswap-ai)** · Product · Real-time AI face swap for your webcam — try it in the browser, no local GPU needed. · Free tier: not stated
+- **[magi2 – Magi 2 AI](https://arcapush.com/startup/ai-ml/magi2-magi-2-ai)** · Product · Magi 2 AI video generator – free 5s 1080p clips with sound, no install · Free tier available
 - **[Makiverse](https://arcapush.com/startup/ai-ml/makiverse)** · Product · AI Manga for Every Creator · Free tier: not stated
 - **[MatchMind](https://agents.arcapush.com/matchmind)** · AI agent · AI football intelligence for World Cup 2026 fan · Free tier: not stated
 - **[MeetNewAI](https://arcapush.com/startup/ai-ml/meetnewai)** · Product · Find AI tools, AI games, and MCP servers by the job. · Free tier: not stated
+- **[melodvo](https://arcapush.com/startup/ai-ml/melodvo)** · Product · Personal songs from a name and a memory · Free tier available
 - **[MiFoto](https://arcapush.com/startup/ai-ml/mifoto)** · Product · Edit, enhance, restore, and create photos online with AI · Free tier: not stated
 - **[Minded](https://arcapush.com/startup/ai-ml/minded)** · Product · Build AI Agents By Recording Your Work · Free tier: not stated
 - **[Minimax H3](https://arcapush.com/startup/ai-ml/minimax-h3)** · Product · minimax h3 Video Generator · Free tier: not stated
@@ -106,6 +119,7 @@
 - **[Paperchat - AI customer support](https://arcapush.com/startup/ai-ml/paperchat-ai-customer-support)** · Product · Train AI Chatbot for Websites, PDFs & Knowledge Bases with Human Handoff · Free tier: not stated
 - **[PASSMYESSAY](https://arcapush.com/startup/ai-ml/passmyessay)** · Product · Make AI-Assisted Writing Sound Like You. · Free tier: not stated
 - **[PhotoCraft AI](https://arcapush.com/startup/ai-ml/photocraft-ai)** · Product · Edit Images by Chatting with an AI Agent · Free tier: not stated
+- **[Photoed – Free AI Photo Editor](https://arcapush.com/startup/ai-ml/photoed-free-ai-photo-editor)** · Product · Edit photos by describing the change: swap backgrounds, remove objects or people, fix lighting and edit text in images, right in your browser. · Free tier available
 - **[PhotoLike](https://arcapush.com/startup/ai-ml/photolike)** · Product · Turn everyday selfies into realistic dating profile photos that look like a friend took them · Free tier: not stated
 - **[PictureToVideo](https://arcapush.com/startup/ai-ml/picturetovideo)** · Product · Image to Video AI – Picture to Video Online \| PictureToVideo · Free tier: not stated
 - **[Presentation Intelligence](https://arcapush.com/startup/ai-ml/presentation-intelligence)** · Product · Next-Gen Presentation. Agent-Native Creation. · Free tier: not stated
@@ -121,9 +135,11 @@
 - **[ReelBoop](https://arcapush.com/startup/ai-ml/reelboop)** · Product · Turn your photos into dance, outfit-change, duet and product videos with AI templates. · Free tier: not stated
 - **[Reference2Video](https://arcapush.com/startup/ai-ml/reference2video)** · Product · Turn a reference video and your photos into a new AI clip · Free tier: not stated
 - **[Remove Vocal](https://arcapush.com/startup/ai-ml/remove-vocal)** · Product · Online AI vocal remover and stem splitter for karaoke, acapellas and backing tracks · Free tier: not stated
+- **[RenderLion](https://arcapush.com/startup/ai-ml/renderlion)** · Product · Turn a script, an idea or a webpage into a narrated AI video with captions and your branding. · Free tier available
 - **[Riff](https://arcapush.com/startup/ai-ml/riff)** · Product · Fresh replies for every post, written on your computer · Free tier: not stated
 - **[Rizz app - Tchatcheur](https://arcapush.com/startup/ai-ml/rizz-app-tchatcheur)** · Product · The AI rizz app that always knows what to text back. · Free tier: not stated
 - **[RouteMux](https://arcapush.com/startup/ai-ml/routemux)** · Product · Paid AI API gateway with one OpenAI-compatible endpoint for multiple AI models, billing, and routing. · Free tier: not stated
+- **[rtZen Bots](https://arcapush.com/startup/ai-ml/rtzen-bots)** · Product · AI bots for the enterprise, made in plain words. Anyone on your team makes a bot from instructions and company files; it cites its sources. · Free tier available
 - **[SearchSpot](https://arcapush.com/startup/ai-ml/searchspot)** · Product · Because great memories need plans that actually work. · Free tier: not stated
 - **[Seedance 3.0 AI Video Generator](https://arcapush.com/startup/ai-ml/seedance-3-0-ai-video-generator)** · Product · Create AI videos, images and audio in one browser workspace · Free tier: 1 Seedance 2.0 Mini video/day, 480p, up to 5 seconds; no card needed
 - **[Seedream55ai](https://arcapush.com/startup/ai-ml/seedream55ai)** · Product · Independent, credit-based AI image generator \(not affiliated with ByteDance\) for text-to-image and image editing. · Free tier: not stated
@@ -139,17 +155,22 @@
 - **[Stand Atlas — JoJo Stand Creator](https://arcapush.com/startup/ai-ml/stand-atlas-jojo-stand-creator)** · Product · Create original JoJo Stand artwork, manga portraits and editable ability cards · Free tier: not stated
 - **[Stat Sniper](https://arcapush.com/startup/ai-ml/stat-sniper)** · Product · Your AI Sports Betting App. · Free tier: not stated
 - **[SynthPulse](https://arcapush.com/startup/ai-ml/synthpulse)** · Product · One creative studio to generate music, images and video with AI. · Free tier: not stated
+- **[THE TISA](https://agents.arcapush.com/the-tisa)** · AI agent · THE TISA is an AI-Powered Software Development Company · Free tier: not stated
 - **[ThoughtStack.ai](https://arcapush.com/startup/ai-ml/thoughtstack-ai)** · Product · Turn AI research into decisions, not chat transcripts · Free tier: not stated
 - **[Tin Computer](https://arcapush.com/startup/ai-ml/tin-computer)** · Product · Autonomous growth for your products · Free tier: not stated
 - **[ToAPIs](https://arcapush.com/startup/ai-ml/toapis)** · Product · OpenAI-compatible AI API gateway uniting text, image, video, and audio models under one key. · Free tier: not stated
 - **[ToMIDI](https://arcapush.com/startup/ai-ml/tomidi)** · Product · Audio to MIDI converter: turn songs, riffs and humming into editable MIDI in your browser · Free tier available
+- **[Trify3D](https://arcapush.com/startup/ai-ml/trify3d)** · Product · Turn images and text into 3D models — run Tripo3D, Meshy, and Rodin side by side. Export GLB/glTF/OBJ/STL. Start free. · Free tier available
 - **[TryH3](https://arcapush.com/startup/ai-ml/tryh3)** · Product · Try any viral AI video trend with your photo · Free tier: not stated
 - **[tta1](https://arcapush.com/startup/ai-ml/tta1)** · Product · Listen to any article, in your language · Free tier: not stated
 - **[UGCad AI](https://agents.arcapush.com/ugcad-ai)** · AI agent · Turns a product URL, prompt, or template into a ready video ad · Free tier: not stated
 - **[Unsora AI](https://arcapush.com/startup/ai-ml/unsora-ai)** · Product · The creative toolkit your AI assistant can call from the chat you're already in · Free tier: not stated
 - **[Valdar](https://arcapush.com/startup/ai-ml/valdar)** · Product · Sports card scanner app for card values and AI grading · Free tier: not stated
+- **[Videostrong](https://arcapush.com/startup/ai-ml/videostrong)** · Product · Solutions and ODM partner for AI companion robots and pet tech hardware - integrable modules, vision and pet AI, R&D adaptation. · Free tier: not stated
 - **[VISTON AI](https://arcapush.com/startup/ai-ml/viston-ai)** · Product · Turning enterprise data into practical, scalable AI outcomes · Free tier: not stated
 - **[Vivify](https://arcapush.com/startup/ai-ml/vivify)** · Product · Change how you look on a live webcam: Face Swap, Try-On, and Restyle in the browser, or as Vivify Camera. · Free tier: not stated
+- **[Voiceshard](https://arcapush.com/startup/ai-ml/voiceshard)** · Product · Turn text into natural speech with realistic AI voics and character voices · Free tier available
+- **[Voiceslab](https://arcapush.com/startup/ai-ml/voiceslab)** · Product · Clone your voice and turn any script into natural speech in 24 languages · Free tier: Free plan with voice cloning and 24-language text to speech, no card needed
 - **[Voicit](https://arcapush.com/startup/ai-ml/voicit)** · Product · AI reports from job interviews and meetings, no bot · Free tier: not stated
 - **[Wan 3.0](https://arcapush.com/startup/ai-ml/wan-3-0)** · Product · AI video generator for image-to-video and text-to-video short clips. · Free tier: not stated
 - **[WSUP AI](https://arcapush.com/startup/ai-ml/wsup-ai)** · Product · Free AI Character Chat · Free tier: not stated

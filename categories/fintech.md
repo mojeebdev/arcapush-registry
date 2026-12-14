@@ -1,9 +1,10 @@
 # FinTech
 
-22 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+25 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[Ascendant Financial](https://arcapush.com/startup/fintech/ascendant-financial)** · Product · Infinite Banking advisors for families and business owners · Free tier: not stated
 - **[BestSendRate](https://arcapush.com/startup/fintech/bestsendrate)** · Product · BestSendRate is an independent comparison website for international money transfers · Free tier: not stated
+- **[Bujit](https://arcapush.com/startup/fintech/bujit)** · Product · The easiest way to track expenses · Free tier available
 - **[Cash Book](https://arcapush.com/startup/fintech/cash-book)** · Product · Say it, snap it, or let Apple Pay log it. · Free tier: not stated
 - **[Decipherlabs](https://arcapush.com/startup/fintech/decipherlabs)** · Product · On-chain payroll infrastructure for DAOs and crypto-native teams. · Free tier: not stated
 - **[DeedArc](https://arcapush.com/startup/fintech/deedarc)** · Product · Property bridging finance software for UK limited companies · Free tier available
@@ -12,7 +13,9 @@
 - **[FlashChange](https://arcapush.com/startup/fintech/flashchange)** · Product · Trusted gift card exchange, crypto exchange and cross-border payment · Free tier: not stated
 - **[helpdol](https://arcapush.com/startup/fintech/helpdol)** · Product · Real-Time Financial Control · Free tier: not stated
 - **[HISAB 360](https://arcapush.com/startup/fintech/hisab-360)** · Product · Connect Excel to your ledger, reconcile and report by conversation · Free tier: not stated
+- **[LazyBooks](https://arcapush.com/startup/fintech/lazybooks)** · Product · AI bookkeeping for small businesses: approve AI-suggested categories in one click. · Free tier: not stated
 - **[Naiza by Limaz](https://arcapush.com/startup/fintech/naiza-by-limaz)** · Product · API-first fraud detection and AML screening for banks and fintechs in Saudi Arabia and the GCC · Free tier: not stated
+- **[Newbizok Tools](https://arcapush.com/startup/fintech/newbizok-tools)** · Product · Twelve free money calculators: mortgage, PMI, auto loan, credit card debt, 401\(k\), savings and paycheck. No sign-up, nothing stored. · Free tier: All twelve calculators, free, no account or card
 - **[Oz Finance Hub](https://arcapush.com/startup/fintech/oz-finance-hub)** · Product · Australia's take-home pay and tax calculators, done right. · Free tier: not stated
 - **[QFXtoQBO](https://arcapush.com/startup/fintech/qfxtoqbo)** · Product · Convert QFX and CSV bank files to QBO locally in your browser. · Free tier: not stated
 - **[Raseed](https://arcapush.com/startup/fintech/raseed)** · Product · Transform the Way You Grow · Free tier: not stated
