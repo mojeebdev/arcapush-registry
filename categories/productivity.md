@@ -1,10 +1,11 @@
 # Productivity
 
-85 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+93 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[Afriindie](https://arcapush.com/startup/productivity/afriindie)** · Product · Showcase what you are building in Africa · Free tier: not stated
 - **[AgentOS](https://arcapush.com/startup/productivity/agentos)** · Product · One company brain for every AI tool your team uses. · Free tier: not stated
 - **[AI Flyer Studio](https://arcapush.com/startup/productivity/ai-flyer-studio)** · Product · Turn text prompts into professional promotional flyers with AI. · Free tier: not stated
+- **[AVIF Converter](https://arcapush.com/startup/productivity/avif-converter)** · Product · Free, private image and PDF tools in your browser · Free tier available
 - **[BafGo — Hiring Shouldn](https://arcapush.com/startup/productivity/bafgo-hiring-shouldn)** · Product · Ask 20 candidates one set of questions. Watch responses on your schedule. Free plan includes 1 active campaign at a time. Upgrade only when you need more runnin · Free tier: not stated
 - **[BeGoodTool.com](https://arcapush.com/startup/productivity/begoodtool-com)** · Product · BeGoodTool.com - Online Tools List · Free tier available
 - **[Bothy](https://arcapush.com/startup/productivity/bothy)** · Product · Chore tracking for shared homes · Free tier: not stated
@@ -18,12 +19,15 @@
 - **[DiffFind](https://arcapush.com/startup/productivity/difffind)** · Product · AI Document & Text Comparison · Free tier: not stated
 - **[DoxBox](https://arcapush.com/startup/productivity/doxbox)** · Product · Receipts And Expense Management · Free tier: not stated
 - **[Edge Arena](https://arcapush.com/startup/productivity/edge-arena)** · Product · Put business decisions on trial with competing AI agents · Free tier: not stated
+- **[ExportTok](https://arcapush.com/startup/productivity/exporttok)** · Product · Export TikTok comments to CSV or Excel. No TikTok login. · Free tier available
 - **[Faxvio](https://arcapush.com/startup/productivity/faxvio)** · Product · Send a fax online from any browser. First page free, pay per page, no subscription. · Free tier: not stated
 - **[Fevle — AI assistant for your desktop, on Windows and macOS](https://arcapush.com/startup/productivity/fevle-ai-assistant-for-your-desktop-on-windows-and-macos)** · Product · Select text in any app and Fevle rewrites it, fixes the grammar, translates or summarizes it, right at your pointer. Free on Windows and macOS. · Free tier: not stated
+- **[Files.fm](https://arcapush.com/startup/productivity/files-fm)** · Product · Files.fm - store, organize and share files with a link, from Riga since 2007 · Free tier available
 - **[Fill PDF from Sheet](https://arcapush.com/startup/productivity/fill-pdf-from-sheet)** · Product · Batch PDF Form Filler · Free tier: not stated
 - **[First 1,000 Users](https://arcapush.com/startup/productivity/first-1-000-users)** · Product · Guides to your first 1,000 users, by stage and product · Free tier: not stated
 - **[FoldCheck](https://arcapush.com/startup/productivity/foldcheck)** · Product · Which apps work on iPhone Duo — folded, unfolded, half-open · Free tier available
 - **[ForexBaz Calculator - فارکس باز \| ForexBaz](https://arcapush.com/startup/productivity/forexbaz-calculator-forexbaz)** · Product · FX Forex Calculator Pip value, position size, profit/loss and margin ForexBaz EN FA API Key: Get Free Pip Value Profit / Loss Position Size Margin Input Currenc · Free tier: not stated
+- **[GeekLink](https://arcapush.com/startup/productivity/geeklink)** · Product · Extract, transcribe and translate video subtitles · Free tier available
 - **[Gemini Omni](https://arcapush.com/startup/productivity/gemini-omni)** · Product · Gemini Omni — All-in-One AI Video Generation and Editing Platform · Free tier: not stated
 - **[GetYouTubeTranscript](https://arcapush.com/startup/productivity/getyoutubetranscript)** · Product · Get the full transcript of any YouTube video, with timestamps, from a pasted link. Web app, Chrome extension, API and MCP server. · Free tier: not stated
 - **[GizmoBench](https://arcapush.com/startup/productivity/gizmobench)** · Product · Free browser tools for everyday tasks. No account required. · Free tier: not stated
@@ -51,11 +55,13 @@
 - **[NestMaxx](https://arcapush.com/startup/productivity/nestmaxx)** · Product · Free online true-shape nesting for laser, plasma and CNC · Free tier: not stated
 - **[Novastart - The Infinite Canvas OS](https://arcapush.com/startup/productivity/novastart-the-infinite-canvas-os)** · Product · Infinite canvas OS for apps, teams and AI agents · Free tier: not stated
 - **[OctoWatch DLP](https://arcapush.com/startup/productivity/octowatch-dlp)** · Product · Cloud or on-prem DLP for Windows teams that need proof. · Free tier: not stated
+- **[OLENRI](https://arcapush.com/startup/productivity/olenri)** · Product · Find Your Next Step · Free tier available
 - **[OmniCanvas](https://arcapush.com/startup/productivity/omnicanvas)** · Product · The infinite-canvas second brain for notes, sketches, and meetings. · Free tier: not stated
 - **[Outsmart Notes](https://arcapush.com/startup/productivity/outsmart-notes)** · Product · The fastest online notepad on the internet. Sub-second load, instant auto-save to IndexedDB, live word count, markdown preview, zero-knowledge encryption, and o · Free tier: Up to 5 saved notes, try with no signup for 60 minutes
 - **[PasteQuill](https://arcapush.com/startup/productivity/pastequill)** · Product · Free transcripts for Instagram Reels and Instagram videos · Free tier: Basic caption extraction, no sign-up
 - **[PDF Studio](https://arcapush.com/startup/productivity/pdf-studio)** · Product · Compress , conver, edit pdf online on PDF Studio · Free tier: not stated
 - **[pdfpix](https://arcapush.com/startup/productivity/pdfpix)** · Product · 31 PDF tools that run in your browser and verify every result. · Free tier: not stated
+- **[PDFTranslate](https://arcapush.com/startup/productivity/pdftranslate)** · Product · Translate native and scanned PDFs while preserving pages, tables, images, and reading order · Free tier available
 - **[PdfWord](https://arcapush.com/startup/productivity/pdfword)** · Product · 61 free PDF tools that run 100% in your browser · Free tier available
 - **[PokerChip.live](https://arcapush.com/startup/productivity/pokerchip-live)** · Product · Free digital poker chips & score keeper for home games · Free tier available
 - **[Portal Messenger](https://arcapush.com/startup/productivity/portal-messenger)** · Product · Answers your Telegram, WhatsApp, Messenger and Instagram chats in your own voice · Free tier available
@@ -66,8 +72,10 @@
 - **[readywhen](https://arcapush.com/startup/productivity/readywhen)** · Product · The things you said you'd do. Done. · Free tier: not stated
 - **[RELAY — Write once. Distribute everywhere.](https://arcapush.com/hackathon/relay-write-once-distribute-everywhere)** · Hackathon build · X-first content distribution. Reformat once, ship to LinkedIn, Medium, and Facebook. · Free tier: not stated
 - **[Remove AI Traces](https://arcapush.com/startup/productivity/remove-ai-traces)** · Product · Find and remove every hidden AI trace in your text. · Free tier: not stated
+- **[RuleSum](https://arcapush.com/startup/productivity/rulesum)** · Product · Free time card calculator with lunch and overtime · Free tier available
 - **[ScopeAI — AI-Powered Scope of Work Generator](https://arcapush.com/hackathon/scopeai-ai-powered-scope-of-work-generator)** · Hackathon build · Turn client chaos into a clean scope in 5 minutes. · Free tier: not stated
 - **[Screen Issues](https://arcapush.com/startup/productivity/screen-issues)** · Product · Free screen testing and dead-pixel diagnosis guides · Free tier: not stated
+- **[ShiftCal](https://arcapush.com/startup/productivity/shiftcal)** · Product · Free rotating shift schedule calendar, 12-month export and shift pay calculator · Free tier: 100% free: all 7 shift presets, 12-month calendar, unlimited iCal/PDF exports, and pay calculator
 - **[Simple Mass Downloader](https://arcapush.com/startup/productivity/simple-mass-downloader)** · Product · Bulk download images, PDFs, and media links in Chrome · Free tier: not stated
 - **[slashkits](https://arcapush.com/startup/productivity/slashkits)** · Product · Free online timer, stopwatch, alarm clock, metronome and printable calendars. No sign-up. · Free tier available
 - **[Social By IDM](https://arcapush.com/startup/productivity/social-by-idm)** · Product · Schedule, Publish & Analyze Social Media from One Workspace · Free tier: not stated

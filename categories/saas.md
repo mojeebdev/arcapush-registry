@@ -1,6 +1,6 @@
 # SaaS
 
-154 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+159 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[9bot](https://arcapush.com/startup/saas/9bot)** · Product · WhatsApp group bot for moderation, automation & APIs · Free tier: not stated
 - **[Accesstive](https://arcapush.com/startup/saas/accesstive)** · Product · Accesstive: Accessibility Compliance. Done Right. · Free tier: not stated
@@ -8,6 +8,7 @@
 - **[ADON FotoBusiness](https://arcapush.com/startup/saas/adon-fotobusiness)** · Product · Online galleries and CRM for photographers: deliver and sell photos, manage clients and bookings · Free tier: not stated
 - **[AeoNut](https://arcapush.com/startup/saas/aeonut)** · Product · AI visibility tracking infrastructure, free for one brand. Runs on your keys, so data is at cost. Every engine and unlimited prompts. · Free tier available
 - **[Africala](https://arcapush.com/startup/saas/africala)** · Product · Enterprise SMS, Voice & WhatsApp API Platform Across Africa · Free tier: not stated
+- **[AgentCeres](https://arcapush.com/startup/saas/agentceres)** · Product · One AI team that builds your website and runs your marketing · Free tier available
 - **[AmbiChat](https://arcapush.com/startup/saas/ambichat)** · Product · AmbiChat – Free Live Chat Software for Websites · Free tier: not stated
 - **[anewera](https://arcapush.com/startup/saas/anewera)** · Product · Agent-ready company profiles for the AI era · Free tier: not stated
 - **[Apex Suite AI](https://arcapush.com/startup/saas/apex-suite-ai)** · Product · One Suite. Infinite Scale. · Free tier: not stated
@@ -35,6 +36,7 @@
 - **[Domain Expiry Checker - Check When Any Domain Expires](https://arcapush.com/startup/saas/domain-expiry-checker-check-when-any-domain-expires)** · Product · Free domain expiry checker. Instantly check when any domain expires with live WHOIS & RDAP, then monitor domain expiration dates and get alerts before they · Free tier: not stated
 - **[EarlyLore](https://arcapush.com/startup/saas/earlylore)** · Product · Research real SaaS products, revenue signals and competitor changes before you build · Free tier: not stated
 - **[EDIBridge](https://arcapush.com/startup/saas/edibridge)** · Product · Retail EDI software for suppliers with visual mapping, AI-assisted setup, and SFTP/AS2 del · Free tier: not stated
+- **[ELECTE](https://arcapush.com/startup/saas/electe)** · Product · Illuminate the future with AI · Free tier: not stated
 - **[Email Verifier & Email Verification Tool \| EmailVerifier.io](https://arcapush.com/startup/saas/email-verifier-amp-email-verification-tool-emailverifier-io)** · Product · Verify email addresses, find verified work emails, and build targeted B2B lead lists. Start with 100 free credits. No credit card required. · Free tier: not stated
 - **[Entergram](https://arcapush.com/startup/saas/entergram)** · Product · The MCP for multiple Telegram accounts. Connect Claude or ChatGPT to all your team's Telegram chats and collaborate in shared workspaces built on top of Telegram. · Free tier: not stated
 - **[EveryDial](https://arcapush.com/startup/saas/everydial)** · Product · Never lose a job to a missed call. · Free tier: not stated
@@ -99,6 +101,7 @@
 - **[RaiseHunt](https://arcapush.com/startup/saas/raisehunt)** · Product · Find investors who fit your startup, then run the raise · Free tier: not stated
 - **[Rankium](https://arcapush.com/startup/saas/rankium)** · Product · Rankium — AI-Powered SEO Platform \| Free Site Audit · Free tier: not stated
 - **[RBQ Exam](https://arcapush.com/startup/saas/rbq-exam)** · Product · Practice questions and mock exams for the RBQ contractor licence exams. · Free tier: not stated
+- **[Rebuild](https://arcapush.com/startup/saas/rebuild)** · Product · Turn app and website references into editable wireframes and user flows. · Free tier available
 - **[RecensioAI](https://arcapush.com/startup/saas/recensioai)** · Product · Online Reputation Management · Free tier: not stated
 - **[Repairius](https://arcapush.com/startup/saas/repairius)** · Product · Repairius – All-in-One Repair Shop & Service Management Software · Free tier: not stated
 - **[Revamp](https://arcapush.com/startup/saas/revamp)** · Product · Website redesign with AI in minutes — All-in-one platform · Free tier: not stated
@@ -121,6 +124,7 @@
 - **[SMSala](https://arcapush.com/startup/saas/smsala)** · Product · Global CPaaS for Messaging, Voice and Authentication · Free tier: not stated
 - **[Source SEO](https://arcapush.com/startup/saas/source-seo)** · Product · 52\+ AI agents research, audit, fix, write and publish your SEO, with your approval at every step. Start with a free SEO audit. · Free tier: not stated
 - **[Spico](https://arcapush.com/startup/saas/spico)** · Product · The AI that sells while you build. · Free tier: not stated
+- **[Sprites](https://arcapush.com/startup/saas/sprites)** · Product · AI ads agent for Google, Meta, TikTok and LinkedIn ads · Free tier available
 - **[StickyHive](https://arcapush.com/startup/saas/stickyhive)** · Product · AI community management for Skool, Circle & Mighty Networks · Free tier: not stated
 - **[Subiq](https://arcapush.com/startup/saas/subiq)** · Product · Track every subscription, manage SaaS spend, and cut waste — before the next renewal hits · Free tier: not stated
 - **[Submit Your Startup](https://arcapush.com/startup/saas/submit-your-startup)** · Product · Where startups launch · Free tier: not stated
@@ -129,6 +133,7 @@
 - **[submora](https://arcapush.com/startup/saas/submora)** · Product · Submora streamlines backlink submission and link management · Free tier: not stated
 - **[SubRedds](https://arcapush.com/startup/saas/subredds)** · Product · Explore the largest subreddits and view them as galleries · Free tier: not stated
 - **[SupaBird](https://arcapush.com/startup/saas/supabird)** · Product · Grow your X audience 2x faster · Free tier: not stated
+- **[supacrm](https://arcapush.com/startup/saas/supacrm)** · Product · The first CRM built for your AI, not for you to fill. Every channel feeds it by MCP or a webhook, so your AI assistant knows everyone you’ve ever talked to. · Free tier available
 - **[Suparelay](https://arcapush.com/startup/saas/suparelay)** · Product · Call any landline or mobile in the world from your browser · Free tier: not stated
 - **[TeamSlide](https://arcapush.com/startup/saas/teamslide)** · Product · Build better presentations, faster, with approved slides right inside PowerPoint. · Free tier: not stated
 - **[Techory.ai](https://arcapush.com/startup/saas/techory-ai)** · Product · Run your entire service business in one powerful platform. · Free tier: not stated
