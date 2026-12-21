@@ -1,6 +1,6 @@
 # HealthTech
 
-14 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+15 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[AskMed](https://arcapush.com/startup/healthtech/askmed)** · Product · Cited medical answers for doctors, from journals and guidelines · Free tier: not stated
 - **[Aurascan](https://arcapush.com/startup/healthtech/aurascan)** · Product · Scan your food. See what the ingredients may do inside your body. · Free tier: not stated
@@ -13,6 +13,7 @@
 - **[notavik - Private AI Medical Scribe](https://arcapush.com/startup/healthtech/notavik-private-ai-medical-scribe)** · Product · Private AI medical scribe that runs on your iPhone, offline · Free tier available
 - **[Pawjojo](https://arcapush.com/startup/healthtech/pawjojo)** · Product · Track your pet's health in seconds and spot problems before they get worse. · Free tier: not stated
 - **[Peptide Calculator by Peptide Library](https://arcapush.com/startup/healthtech/peptide-calculator-by-peptide-library)** · Product · Free peptide reconstitution & dose conversion calculator · Free tier available
+- **[ShapePeek](https://arcapush.com/startup/healthtech/shapepeek)** · Product · Compare adult body proportions in 2D and 3D. · Free tier available
 - **[tapwod](https://arcapush.com/startup/healthtech/tapwod)** · Product · One tap gives you today's home workout, with a 3D trainer. · Free tier available
 - **[Tonelva - Blood Pressure Log](https://arcapush.com/startup/healthtech/tonelva-blood-pressure-log)** · Product · Blood pressure diary: log readings, print a doctor's report · Free tier available
 - **[Whate](https://arcapush.com/startup/healthtech/whate)** · Product · Zero-Decision Meal Intelligence · Free tier: not stated
