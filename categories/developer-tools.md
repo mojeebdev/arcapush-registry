@@ -1,8 +1,9 @@
 # Developer Tools
 
-68 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+84 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[3D Converter](https://arcapush.com/startup/developer-tools/3d-converter)** · Product · Free online 3D model converter and viewer. Convert STL, OBJ, PLY, GLB, glTF, FBX, 3MF and more in your browser, with no sign-up and validated downloads. · Free tier available
+- **[Abliterated Relay](https://arcapush.com/startup/developer-tools/abliterated-relay-2)** · Product · An API with a 1,048,576-token context window and prompt caching for long documents. · Free tier: not stated
 - **[act101](https://arcapush.com/startup/developer-tools/act101)** · Product · Build bigger, better, faster, for less. · Free tier: not stated
 - **[Agentopia](https://arcapush.com/startup/developer-tools/agentopia)** · Product · A cozy office that visualizes your AI agents at work · Free tier: not stated
 - **[AI SaaS Directory Listing Generator](https://arcapush.com/startup/developer-tools/ai-saas-directory-listing-generator)** · Product · Generate structured directory copy for your SaaS using a product URL. · Free tier: not stated
@@ -13,6 +14,7 @@
 - **[BeatAPI](https://arcapush.com/startup/developer-tools/beatapi)** · Product · One API for AI models, data, and agent tools · Free tier: not stated
 - **[Best Discord](https://arcapush.com/startup/developer-tools/best-discord)** · Product · The all-in-one Discord directory: discover and list servers, bots, templates, and emojis. · Free tier: not stated
 - **[BoltShot](https://arcapush.com/startup/developer-tools/boltshot)** · Product · "Screenshot API for developers" · Free tier: not stated
+- **[ByteByson](https://arcapush.com/startup/developer-tools/bytebyson)** · Product · Fast native Mac SFTP and FTPS file transfer client. · Free tier available
 - **[CallMeMCP](https://arcapush.com/startup/developer-tools/callmemcp)** · Product · Give AI your phone number: your AI agent calls your phone and gets your spoken answer back. · Free tier: not stated
 - **[ChartUp](https://arcapush.com/startup/developer-tools/chartup)** · Product · Top-rated Solana & EVM volume bots and developer tools. · Free tier: not stated
 - **[CircleSaaS \| A Visual Directory of Startups](https://arcapush.com/startup/developer-tools/circlesaas-a-visual-directory-of-startups)** · Product · Thousands of tiles arranged in concentric rings. Claim one, drop your logo, get discovered. · Free tier: not stated
@@ -27,12 +29,18 @@
 - **[dochost](https://arcapush.com/startup/developer-tools/dochost)** · Product · Turn HTML or Markdown into a shareable link, no signup · Free tier available
 - **[DuoPlus](https://arcapush.com/startup/developer-tools/duoplus)** · Product · Real ARM Android cloud phones for teams and app testing · Free tier: not stated
 - **[EggAPI](https://arcapush.com/startup/developer-tools/eggapi)** · Product · Low-cost REST & MCP API for top image and video models · Free tier: not stated
+- **[FileForge](https://arcapush.com/startup/developer-tools/fileforge)** · Product · 87 free file tools that run in your browser: HEIC to JPG, compress and resize images, merge, split and sign PDFs, Markdown to PDF, CSV to JSON. Works offline… · Free tier: not stated
+- **[Findesse](https://arcapush.com/startup/developer-tools/findesse)** · Product · A software directory your AI agent can search and add to · Free tier available
 - **[Fluxtail](https://arcapush.com/startup/developer-tools/fluxtail)** · Product · Manage your logs from your AI tools. · Free tier: not stated
 - **[FormCourier CRM Pro](https://arcapush.com/startup/developer-tools/formcourier-crm-pro)** · Product · Send WordPress form submissions to your CRM, with field mapping and delivery logs. · Free tier: not stated
+- **[Fractional DevOps, SysOps, SRE & Security \| Ops23](https://arcapush.com/startup/developer-tools/fractional-devops-sysops-sre-security-ops23)** · Product · Fractional DevOps, SysOps, SRE & Security for growing businesses. Get senior cloud infrastructure, automation and security expertise on demand - without a… · Free tier: not stated
 - **[Free App Logo](https://arcapush.com/startup/developer-tools/free-app-logo)** · Product · Create a professional app logo and every brand asset you need, completely free. · Free tier: not stated
 - **[FWFW](https://arcapush.com/startup/developer-tools/fwfw)** · Product · Discover the world's websites \+ free SEO & domain tools · Free tier: not stated
 - **[HackerMe](https://arcapush.com/startup/developer-tools/hackerme)** · Product · HackerMe: scan your website, start free · Free tier available
+- **[Hackrouter](https://arcapush.com/startup/developer-tools/hackrouter)** · Product · One OpenAI- and Anthropic-compatible API, one balance. · Free tier: not stated
 - **[Haptics Explorer](https://arcapush.com/startup/developer-tools/haptics-explorer)** · Product · Feel iOS haptic patterns on a real iPhone, copy the code · Free tier: not stated
+- **[Heaven](https://arcapush.com/startup/developer-tools/heaven)** · Product · Fast, cheap, reliable sandboxes for agents. Spin up 100 from one snapshot and run them in parallel. · Free tier: not stated
+- **[Heretic Relay](https://arcapush.com/startup/developer-tools/heretic-relay)** · Product · OpenAI-compatible API for DeepSeek V4.1 Flash 1214 Uncensored, grouping agent retries by X-Task-ID. · Free tier: not stated
 - **[HOL Guard](https://arcapush.com/startup/developer-tools/hol-guard)** · Product · Policy checks for AI coding agent actions, run on your own machine · Free tier: not stated
 - **[img2threejs](https://arcapush.com/startup/developer-tools/img2threejs)** · Product · Turn one image into a website-ready Three.js component · Free tier: not stated
 - **[IsDownNow](https://arcapush.com/startup/developer-tools/isdownnow)** · Product · Real-time website & server status checker, live outage map, and outage news for 3,214\+ online services. · Free tier available
@@ -42,15 +50,17 @@
 - **[LogBrew](https://arcapush.com/startup/developer-tools/logbrew)** · Product · Find and fix production bugs with AI · Free tier: 100k errors and 50 GB of logs a month, no card needed
 - **[LurkAPI](https://arcapush.com/startup/developer-tools/lurkapi)** · Product · A social media data API that answers in about a second · Free tier: not stated
 - **[Mainplane](https://arcapush.com/startup/developer-tools/mainplane)** · Product · Bots that run on your own machines · Free tier: Free and open source \(MIT\)
+- **[MonitorAH — Uptime monitoring for everything you run](https://arcapush.com/startup/developer-tools/monitorah-uptime-monitoring-for-everything-you-run)** · Product · HTTP, SSL, DNS, WHOIS, ports, heartbeats, and more — with branded status pages and a full REST API. Built for developers, agencies, in-house IT, and small… · Free tier: not stated
 - **[MyBgRemover](https://arcapush.com/startup/developer-tools/mybgremover)** · Product · Instantly remove image backgrounds with our AI tool · Free tier: not stated
 - **[OMOPHub](https://arcapush.com/startup/developer-tools/omophub)** · Product · The vocabulary stack for healthcare data teams · Free tier available
 - **[outship](https://arcapush.com/startup/developer-tools/outship)** · Product · Everyone says they ship. Now you can prove it. · Free tier: Free; optional onchain attestation costs a small Base network fee
 - **[Pangolinfo Amazon Scraper API](https://arcapush.com/startup/developer-tools/pangolinfo-amazon-scraper-api)** · Product · Real-time Amazon product, search, review and best-seller data in structured JSON across 20\+ marketplaces; 99% success rate; 60 free credits/month; no card. · Free tier: 60 free credits/month, no card
 - **[PeerFix — Builders helping builders](https://arcapush.com/startup/developer-tools/peerfix-builders-helping-builders)** · Product · Post a blocker, get free community help or pay an expert to solve it instantly. · Free tier: not stated
 - **[Pereval Dating API](https://arcapush.com/startup/developer-tools/pereval-dating-api)** · Product · The API that connects independent dating apps · Free tier available
-- **[PromptRank](https://arcapush.com/startup/developer-tools/promptrank)** · Product · Grade your prompt. Earn your rank. No mercy. · Free tier: not stated
+- **[Postgale](https://arcapush.com/startup/developer-tools/postgale)** · Product · Social media publishing API and remote MCP server for AI agents and developers · Free tier: not stated
 - **[RedLinz](https://arcapush.com/startup/developer-tools/redlinz)** · Product · Change requests built for AI agents. · Free tier: not stated
-- **[RoastURL — Precision AI Startup Audit](https://arcapush.com/startup/developer-tools/roasturl-precision-ai-startup-audit)** · Product · Drop your URL. Get burned. Share the pain. · Free tier: not stated
+- **[ReviewLake](https://arcapush.com/startup/developer-tools/reviewlake)** · Product · Reviews from 50\+ sites in one API · Free tier: not stated
+- **[RoastURL — Precision AI Startup Audit](https://arcapush.com/startup/developer-tools/roasturl-precision-ai-startup-audit)** · Product · Drop your URL. Get burned. Share the pain. · Free tier available
 - **[SaaS Name Generator](https://arcapush.com/startup/developer-tools/saas-name-generator)** · Product · Generate brandable startup name ideas with taglines and positioning directions. · Free tier: not stated
 - **[Scrapewise](https://arcapush.com/startup/developer-tools/scrapewise)** · Product · Turn ALL your competitors' pages into clean data. · Free tier: not stated
 - **[Shadcn Examples](https://arcapush.com/startup/developer-tools/shadcn-examples)** · Product · Reusable Shadcn UI Examples & Blocks · Free tier: not stated
@@ -60,15 +70,21 @@
 - **[Software Development Company - Enterprise Web & Mobile Application Development](https://arcapush.com/startup/developer-tools/software-development-company-enterprise-web-amp-mobile-application-development)** · Product · Zealous System is an emerging software development company serving clients in Europe, UK and USA. We provide advanced web design, development and… · Free tier: not stated
 - **[Sonar](https://arcapush.com/startup/developer-tools/sonar)** · Product · See what's really tracking on your site. · Free tier: not stated
 - **[Sprite Sheet Builder](https://arcapush.com/startup/developer-tools/sprite-sheet-builder)** · Product · Free online sprite sheet maker with engine-ready exports · Free tier: All sprite sheet tools free, no account needed
+- **[Stable API](https://arcapush.com/startup/developer-tools/stable-api)** · Product · OpenAI-compatible API relay for 300\+ models · Free tier: not stated
 - **[Stackbrief](https://arcapush.com/startup/developer-tools/stackbrief)** · Product · The architectural brief before a code change. · Free tier: not stated
+- **[StaticBox](https://arcapush.com/startup/developer-tools/staticbox)** · Product · A real Chrome browser for AI agents that keeps your logins, on a real US home IP · Free tier: 5 minutes as a guest, no email needed, then 7 days free without a card
 - **[SubmitMyStartup](https://arcapush.com/startup/developer-tools/submitmystartup)** · Product · Find where to submit your startup: MCP server \+ planner · Free tier: Everything: the list, planner, API and MCP server, no sign-in
+- **[Switchboard](https://arcapush.com/startup/developer-tools/switchboard)** · Product · Every agent you use. Every person you love. In your messaging apps. · Free tier available
 - **[The AI Coding Agent Dashboard to 10x Your Life \| 10u](https://arcapush.com/startup/developer-tools/the-ai-coding-agent-dashboard-to-10x-your-life-10u)** · Product · 10u is an AI coding agent dashboard. Run every agent you use, including Claude Code and Codex, side by side, and answer the ones that need you. · Free tier: not stated
 - **[TokenMilo](https://arcapush.com/startup/developer-tools/tokenmilo)** · Product · One API key for Claude and GPT models. Claude at least 77% below official pricing, GPT at least 89%. OpenAI- and Anthropic-compatible, works with Claude Code, Cursor and Codex. · Free tier: not stated
+- **[Trustline](https://arcapush.com/startup/developer-tools/trustline)** · Product · E-signature API and MCP server for AI agents · Free tier: not stated
+- **[Uncensored Relay](https://arcapush.com/startup/developer-tools/uncensored-relay-2)** · Product · OpenAI-compatible API for chat apps and JSON requests, built around long context and prompt caching. · Free tier: not stated
 - **[Unicorn Platform 🦄 AI Website Builder for Busy Founders](https://arcapush.com/startup/developer-tools/unicorn-platform-ai-website-builder-for-busy-founders)** · Product · Easy to use AI-powered, drag-and-drop website, SAAS landing, directory, and blog builder for startups, mobile apps, and SaaS. 100% no code, no design skills… · Free tier: not stated
 - **[Unitpost](https://arcapush.com/startup/developer-tools/unitpost)** · Product · Send transactional email, campaigns and SMS from one API. Coding agents connect through a hosted MCP server with OAuth. Free plan: 5,000 emails a month. · Free tier: not stated
 - **[USAddressGen](https://arcapush.com/startup/developer-tools/usaddressgen)** · Product · Free Random US Address Generator for Testing · Free tier available
 - **[VPS Snaps](https://arcapush.com/startup/developer-tools/vps-snaps)** · Product · Scheduled backups for your servers, into a bucket you own · Free tier: not stated
 - **[Weave](https://arcapush.com/startup/developer-tools/weave)** · Product · See what your engineers ship, what your AI costs, and what it's worth. · Free tier: not stated
-- **[Xunfollow](https://arcapush.com/startup/developer-tools/xunfollow)** · Product · See who doesn't follow you back on X and unfollow them safely, in one day. · Free tier: not stated
+- **[XSI-Ai paid Apify catalog](https://agents.arcapush.com/xsi-ai-paid-apify-catalog)** · AI agent · Paid Apify Actors for AI agents. Own Apify token, pay on Apify. · Free tier: not stated
+- **[Xunfollow](https://arcapush.com/startup/developer-tools/xunfollow)** · Product · See who doesn't follow you back on X and unfollow them safely, in one day. · Free tier available
 
 Licensed CC BY 4.0. Please attribute Arcapush.

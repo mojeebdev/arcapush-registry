@@ -1,9 +1,10 @@
 # Lifestyle
 
-30 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+36 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[AI Hairstyle Fit](https://arcapush.com/startup/lifestyle/ai-hairstyle-fit)** · Product · Try a new haircut on your own photo with AI · Free tier available
 - **[Arcanumber](https://arcapush.com/startup/lifestyle/arcanumber)** · Product · Free Numerology & Tarot Calculators Step by Step · Free tier available
+- **[Attractiveness Check](https://arcapush.com/startup/lifestyle/attractiveness-check)** · Product · Free AI attractiveness test, then your glow-up plan · Free tier available
 - **[Aurora Forecast - Lumavik](https://arcapush.com/startup/lifestyle/aurora-forecast-lumavik)** · Product · Northern lights forecast with live Kp and aurora alerts · Free tier: not stated
 - **[BaZi Calculator](https://arcapush.com/startup/lifestyle/bazi-calculator)** · Product · Your Four Pillars, in plain English. · Free tier available
 - **[Big5Test](https://arcapush.com/startup/lifestyle/big5test)** · Product · Free personality tests with a little character · Free tier: not stated
@@ -19,15 +20,20 @@
 - **[MatriTotal](https://arcapush.com/startup/lifestyle/matritotal)** · Product · Digital wedding invitations online in minutes — elegant, personal, and ready to share. · Free tier: not stated
 - **[Mood Church](https://arcapush.com/startup/lifestyle/mood-church)** · Product · A quiet online space for Christian prayer and Bible reading · Free tier available
 - **[MyType Dir](https://arcapush.com/startup/lifestyle/mytype-dir)** · Product · Take the free MyType test: tap the faces you like and discover your visual type. · Free tier: not stated
+- **[OnlineFidget](https://arcapush.com/startup/lifestyle/onlinefidget)** · Product · Free browser-based interactive fidget toys and calming sensory tools · Free tier available
+- **[OrigamiSteps](https://arcapush.com/startup/lifestyle/origamisteps)** · Product · Free step-by-step origami tutorials and printable paper-folding diagrams · Free tier available
 - **[Pet Tarot Cards](https://arcapush.com/startup/lifestyle/pet-tarot-cards)** · Product · Pet tarot cards painted from a photo of your dog or cat: an AI-made custom 78-card deck with a guidebook and print files. · Free tier available
 - **[PlainAstro](https://arcapush.com/startup/lifestyle/plainastro)** · Product · Free birth charts and astrology in plain words · Free tier: not stated
+- **[Polaris Tarot](https://arcapush.com/startup/lifestyle/polaris-tarot)** · Product · Draw tarot cards in a moonlit garden and revisit AI interpretations in your journal. · Free tier available
 - **[Premue My Life](https://arcapush.com/startup/lifestyle/premue-my-life)** · Product · Simulate the life paths you didn't take · Free tier: Free 1-year preview
+- **[PrintableHiddenPictures](https://arcapush.com/startup/lifestyle/printablehiddenpictures)** · Product · 1,200\+ free printable hidden-picture PDF puzzles for kids and classrooms · Free tier available
 - **[Rate My Face](https://arcapush.com/startup/lifestyle/rate-my-face)** · Product · AI face rating and feedback in five seconds · Free tier: not stated
 - **[Smakplan](https://arcapush.com/startup/lifestyle/smakplan)** · Product · Plan meals around a weekly budget and see the grocery estimate change as you swap recipes. · Free tier available
 - **[SoulFul GLO](https://arcapush.com/startup/lifestyle/soulful-glo)** · Product · Guided meditation and Pena sound journeys · Free tier: Free download and a free eight-minute Pena introduction on the website.
 - **[StagePeek](https://arcapush.com/startup/lifestyle/stagepeek)** · Product · Preview concert seat views in 2D and 3D before you buy · Free tier: not stated
 - **[TapMap](https://arcapush.com/startup/lifestyle/tapmap)** · Product · Discover places, save favorites and plan time with friends on one map. · Free tier available
 - **[Telvio](https://arcapush.com/startup/lifestyle/telvio)** · Product · Cheap international calls to 200\+ countries over WiFi - no roaming, no sign-up. · Free tier: not stated
+- **[The Styled Soul – DIY and home decor ideas that look expensive and are actually doable](https://arcapush.com/startup/lifestyle/the-styled-soul-diy-and-home-decor-ideas-that-look-expensive-and-are-actually-doable)** · Product · DIY and home decor ideas that look expensive and are actually doable · Free tier: not stated
 - **[Trakket](https://arcapush.com/startup/lifestyle/trakket)** · Product · Plan your itinerary and track trip expenses offline in local currencies. · Free tier available
 - **[tripto.to](https://arcapush.com/startup/lifestyle/tripto-to)** · Product · Your bookings, day plans, documents, and saved places—beautifully together. · Free tier: not stated
 - **[What Is My Arcana? Arcana Calculator by Find My Arcana](https://arcapush.com/startup/lifestyle/what-is-my-arcana-arcana-calculator-by-find-my-arcana)** · Product · Pick your date of birth and get your tarot birth card, with every step of the sum shown · Free tier available
