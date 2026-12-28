@@ -1,12 +1,12 @@
 # Arcapush registry
 
-[Arcapush](https://arcapush.com) is discovery and distribution infrastructure for independent builders. This is an open, plain-markdown copy of its public listings: the products, AI agents and hackathon builds published there, one file per category. Each entry has the build's name, its tagline, its free-tier line as the builder stated it, and a link to its Arcapush page.
+[Arcapush](https://arcapush.com) is discovery and distribution infrastructure for independent builders. This is an open, plain-Markdown copy of its public listings: products and AI agents, one file per category, regenerated every week. Each entry has the build's name, its tagline, its free-tier line as the builder stated it, and a link to its Arcapush page.
 
 Only approved, visible, non-archived listings are included, and only public fields. No emails or other private details are ever published here.
 
 ## Categories
 
-989 listings in 31 categories.
+987 listings in 31 categories.
 
 > **Last generated:** 2026-12-28 (UTC)
 
@@ -35,12 +35,29 @@ Only approved, visible, non-archived listings are included, and only public fiel
 - [Payments](categories/payments.md) (1)
 - [Personal Development](categories/personal-development.md) (1)
 - [Privacy & Security](categories/privacy-security.md) (18)
-- [Productivity](categories/productivity.md) (112)
+- [Productivity](categories/productivity.md) (110)
 - [PropTech](categories/proptech.md) (16)
 - [SaaS](categories/saas.md) (178)
 - [Social](categories/social.md) (12)
 - [Wallet & Identity](categories/wallet-identity.md) (1)
 - [Web3 / Crypto](categories/web3-crypto.md) (1)
+
+## Use it
+
+- **Read or reuse the files here.** They are plain Markdown under CC BY 4.0.
+- **Search:** `GET https://arcapush.com/.well-known/search?q=your+words` answers in Markdown and needs no account.
+- **For AI assistants:** [llms.txt](https://arcapush.com/llms.txt), [llms-full.txt](https://arcapush.com/llms-full.txt), or add `.md` to any listing's Arcapush address.
+- **Browse:** [arcapush.com/registry](https://arcapush.com/registry) and [agents.arcapush.com](https://agents.arcapush.com).
+
+Listings are in alphabetical order. A paid placement on Arcapush does not change anything in this repository.
+
+## List your build
+
+Listing is free for up to three builds:
+
+- on the web at [arcapush.com/submit](https://arcapush.com/submit),
+- from the terminal with the [Arcapush CLI](https://github.com/mojeebdev/arcapush-cli): `npx --yes @blindspotlab/arcapush@latest`,
+- through an AI assistant connected to `https://mcp.arcapush.com/mcp`, with your approval on every write.
 
 ## Contributing
 
@@ -68,3 +85,5 @@ You may share and adapt it, including commercially, as long as you give credit.
 > Source: [Arcapush registry](https://github.com/mojeebdev/arcapush-registry), CC BY 4.0, from [arcapush.com](https://arcapush.com).
 
 The names, taglines and links describe builds made by their own builders; trademarks belong to their owners.
+
+Follow [@arcapush](https://x.com/arcapush) on X. If this registry is useful to you, star it.

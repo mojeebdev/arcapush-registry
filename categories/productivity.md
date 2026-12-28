@@ -1,6 +1,6 @@
 # Productivity
 
-112 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
+110 listings from [Arcapush](https://arcapush.com). Generated; do not edit by hand. [Back to all categories](../README.md).
 
 - **[a2zMigrations OST to PST Converter](https://arcapush.com/startup/productivity/a2zmigrations-ost-to-pst-converter)** · Product · Preview and convert offline Outlook mailboxes to PST on Windows or Mac. · Free tier: not stated
 - **[Afriindie](https://arcapush.com/startup/productivity/afriindie)** · Product · Showcase what you are building in Africa · Free tier: not stated
@@ -84,10 +84,8 @@
 - **[Ready SVG](https://arcapush.com/startup/productivity/ready-svg)** · Product · AI SVG maker from text or images for laser, cut, and everyday design · Free tier: not stated
 - **[readywhen](https://arcapush.com/startup/productivity/readywhen)** · Product · The things you said you'd do. Done. · Free tier: not stated
 - **[RedesignPDF](https://arcapush.com/startup/productivity/redesignpdf)** · Product · Edit a PDF by selecting part of a page and describing the change you want. · Free tier: not stated
-- **[RELAY — Write once. Distribute everywhere.](https://arcapush.com/hackathon/relay-write-once-distribute-everywhere)** · Hackathon build · X-first content distribution. Reformat once, ship to LinkedIn, Medium, and Facebook. · Free tier: not stated
 - **[Remove AI Traces](https://arcapush.com/startup/productivity/remove-ai-traces)** · Product · Find and remove every hidden AI trace in your text. · Free tier: not stated
 - **[RuleSum](https://arcapush.com/startup/productivity/rulesum)** · Product · Free time card calculator with lunch and overtime · Free tier available
-- **[ScopeAI — AI-Powered Scope of Work Generator](https://arcapush.com/hackathon/scopeai-ai-powered-scope-of-work-generator)** · Hackathon build · Turn client chaos into a clean scope in 5 minutes. · Free tier: not stated
 - **[Screen Issues](https://arcapush.com/startup/productivity/screen-issues)** · Product · Free screen testing and dead-pixel diagnosis guides · Free tier: not stated
 - **[ShiftCal](https://arcapush.com/startup/productivity/shiftcal)** · Product · Free rotating shift schedule calendar, 12-month export and shift pay calculator · Free tier: 100% free: all 7 shift presets, 12-month calendar, unlimited iCal/PDF exports, and pay calculator
 - **[ShortcutGrid](https://arcapush.com/startup/productivity/shortcutgrid)** · Product · Free keyboard shortcuts, Unicode symbols, Alt codes, CLI commands and printable cheat sheets. · Free tier available

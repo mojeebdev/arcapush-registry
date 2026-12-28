@@ -1,7 +1,7 @@
 <!-- Copy this file to submissions/<your-build>.md. Plain text only; no emails or private details. -->
 
 - Name:
-- Type: product | AI agent | hackathon build
+- Type: product | AI agent
 - Primary URL (https):
 - Tagline (one line):
 - Category:
